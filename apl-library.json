@@ -1,20 +1,20 @@
 {
-  "name": "qig_warp",
-  "package": "qig-warp",
-  "version": "1.0.0",
-  "title": "مكتبة qig_warp — مكتبة qig_warp للغة APL للغة APL",
-  "description": "مكتبة qig_warp للغة APL. كلمات عربية للغة APL تلف حزمة qig_warp.",
-  "entry": "qig_warp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "qig-warp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "qig_warp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-qig_warp"
+ "name": "qig_warp",
+ "package": "qig-warp",
+ "version": "1.0.0",
+ "title": "مكتبة qig_warp للغة APL",
+ "description": "مكتبة qig_warp للغة APL. كلمات عربية للغة APL تلف حزمة qig_warp.",
+ "entry": "qig_warp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "qig-warp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "qig_warp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-qig_warp"
 }
