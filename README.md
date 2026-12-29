@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة qig_warp للغة APL
 
 مكتبة qig_warp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `qig_warp`.
